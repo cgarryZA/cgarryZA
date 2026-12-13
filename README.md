@@ -18,9 +18,6 @@ results. MEng Electronic Engineering and MSc Scientific Computing, Durham Univer
 
 - [MachineChecked](https://github.com/cgarryZA/MachineChecked): read a mathematical paper beside
   its Lean formalisation, claim by claim. Site: [machinechecked.org](https://machinechecked.org).
-- [papercheck](https://github.com/cgarryZA/papercheck): a reproducible audit harness for
-  mathematical LaTeX papers.
-- [Ariadne](https://github.com/cgarryZA/Ariadne): an MCP server for running a literature review.
 
 **Hardware**
 
